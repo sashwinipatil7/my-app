@@ -1,7 +1,8 @@
-// src/UserContext.js
+
+// the useContext(UserContext) gives direct access to the value ({ name: "Ashwini", city: "Pune" }).
 import { createContext } from "react";
 
-// Step 1: Create Context
+
 const UserContext = createContext();
 
 export default UserContext;

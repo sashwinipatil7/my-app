@@ -1,16 +1,16 @@
-// import React from "react";
-// import Counter from"./Counter";
+import React from "react";
+import Counter from"./component/Counter";
 
-// function App(){
-//   return (
-//     <div>
-//       <h1>simple counter App/</h1>
-//       <Counter/>
+function App(){
+  return (
+    <div>
+      <h1>simple counter App</h1>
+      <Counter/>
       
-//       </div>
-//   );
-// }
-// export default App;
+      </div>
+  );
+}
+export default App;
 
 // import React from "react";
 
@@ -86,25 +86,25 @@
 
 // export default App;
 
-//use context hook
-// src/App.jsx
-import React from "react";
-import UserContext from "./component/UserContext";
-import Child from "./component/Child";
+// //use context hook
+// // src/App.jsx
+// import React from "react";
+// import UserContext from "./component/UserContext";
+// import Child from "./component/Child";
 
-function App() {
-  const user = { name: "Ashwini", city: "Pune" };
+// function App() {
+//   const user = { name: "Ashwini", city: "Pune" };
 
-  return (
-    // Provide the context value
-    <UserContext.Provider value={user}>
-      <div>
-        <h2  style={{
-            backgroundColor: "pink"}}> useContext hook practice Example</h2>
-        <Child />
-      </div>
-    </UserContext.Provider>
-  );
-}
+//   return (
+//     // Provide eWraps components and provides shared data
+//     <UserContext.Provider value={user}>
+//       <div>
+//         <h2  style={{
+//             backgroundColor: "pink"}}> useContext hook practice Example</h2>
+//         <Child />
+//       </div>
+//     </UserContext.Provider>
+//   );
+// }
 
-export default App;
+// export default App;

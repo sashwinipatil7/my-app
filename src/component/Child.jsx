@@ -1,9 +1,9 @@
-// src/Child.jsx
+
 import React, { useContext } from "react";
 import UserContext from "./UserContext";
 
 function Child() {
-  // Step 3: Consume data
+ 
   const user = useContext(UserContext);
 
   return (
